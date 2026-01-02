@@ -18,5 +18,7 @@ backend_ai/venv/
 .DS_Store
 
 # VS Code workspace
-.vscode/
 
+backend_ai/firebase_key.json 
+config.bat
+node_modules
